@@ -1,0 +1,49 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go build program.
+/bin/
+bootstrap
+
+# Go workspace file
+go.work
+
+# Environment variables
+.env
+
+# CDK outputs
+cdk-outputs.json
+
+# Lambda deployment package
+lambda/function.zip
+lambda/bootstrap
+
+# Node modules and deps
+node_modules/
+**/*.lock
+
+# CDK
+infrastructure/node_modules/
+infrastructure/lib/*.js
+infrastructure/lib/*.d.ts
+infrastructure/bin/*.js
+infrastructure/bin/*.d.ts
+infrastructure/cdk.out/
+infrastructure/*.tsbuildinfo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.yml
